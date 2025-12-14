@@ -1,0 +1,12 @@
+fastapi
+uvicorn
+pydantic
+python-dotenv
+boto3
+torch
+transformers
+sentence-transformers
+pypdf
+chromadb
+sentence-transformers
+tqdm
